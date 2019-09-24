@@ -121,7 +121,7 @@ These are the categories in which challenges are classified in a generic CTF. Th
 
 For more in-detail description of CTFs, checkout [team bi0s's wiki](https://teambi0s.gitlab.io/bi0s-wiki/).
 
-Once you are comfortable with the first resource in each category, checkout challenges of last year's ectf [here](https://github.com/rsa-ctf/ectf2018)
+Once you are comfortable with the first resource in each category, checkout challenges of last year's ectf [here](https://github.com/rsa-ctf/ectf2018).
 
 Take up a category, read up and start solving challenges!
 
