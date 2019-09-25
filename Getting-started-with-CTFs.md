@@ -51,7 +51,7 @@ Generally, jeopardy style CTFs have various categories. The following are some c
 
 * [overthewire's natas](http://overthewire.org/wargames/natas/): Starts with very easy challenges and goes till very hard.
 * [Hack This Site](https://www.hackthissite.org/pages/index/index.php): An amazing website with a variety of challenges.
-* [ctf101's web exploitation](https://ctf101.org/web-exploitation/overview/)
+* [ctf101's web exploitation](https://ctf101.org/web-exploitation/overview/): This has examples that you can try out.
 
 ### b. Reverse Engineering (RE)
 
