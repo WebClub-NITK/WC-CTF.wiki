@@ -50,8 +50,8 @@ Generally, jeopardy style CTFs have various categories. The following are some c
 **Resources**:  
 
 * [overthewire's natas](http://overthewire.org/wargames/natas/): Starts with very easy challenges and goes till very hard.
-
 * [Hack This Site](https://www.hackthissite.org/pages/index/index.php): An amazing website with a variety of challenges.
+* [ctf101's web exploitation](https://ctf101.org/web-exploitation/overview/)
 
 ### b. Reverse Engineering (RE)
 
@@ -97,9 +97,7 @@ As you move forward, you’ll have to read and learn a lot. Some reading materia
 You'll need to read some basic concepts in crypto in general to solve crypto challenges.
 
 * [crypto101](https://www.crypto101.io/): This is good introductory book for crypto. Explains each concept in a simple manner.
-
 * [Hacking secret ciphers with Python](https://inventwithpython.com/hackingciphers.pdf): A hands-on approach to crypto. Read and understand the algorithm, implement it and break it. Good book for beginners.
-
 * [Crypto CTF](https://cryp.toc.tf/): A special CTF with only crypto challenges. It is over, but you can register and solve the challenges.
 
 
